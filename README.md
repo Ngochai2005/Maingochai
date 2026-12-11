@@ -15,7 +15,7 @@ canvas{position:fixed;top:0;left:0;z-index:1}
 </style>
 </head>
 <body>
-<div class="mnh-wrap"><div class="mnh">𝓜𝓝𝓗</div><div class="tan-lua">🌊 MAI NGOC HAI 🌊</div></div>
+<div class="mnh-wrap"><div class="mnh">𝓜𝓝𝓗</div><div class="tan-lua">🌊 NGOC HAI 🌊</div></div>
 <div class="go" id="go"></div>
 <div class="hint">bản quyền thuộc MNH</div>
 <canvas id="c"></canvas>
